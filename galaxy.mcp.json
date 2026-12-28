@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "galaxy": {
+      "type": "http",
+      "url": "https://projectgalaxy.cn/mcp/v1.2.0"
+    }
+  }
+}
